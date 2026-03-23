@@ -1,0 +1,20 @@
+# 飞书配置
+feishu:
+  webhook: "https://open.feishu.cn/open-apis/bot/v2/hook/46efa752-c580-4469-8189-600205a8b565"
+
+# 客服系统配置
+customer_service:
+  login_url: "https://sys.ai.kxkx888.com/pc-main/work/index.html#/finance"
+  username: "17760799891"
+  password: "qq123456"
+  
+  username_selector: "input[type='text'], input[name='username'], input[placeholder*='账号'], input[placeholder*='手机']"
+  password_selector: "input[type='password'], input[name='password'], input[placeholder*='密码']"
+  submit_selector: "button[type='submit'], button:has-text('登录'), button:has-text('登 录')"
+  
+  chat_input_selector: "textarea.text-input"
+  send_btn_selector: ".btn-send"
+  message_selector: ".message-content"
+
+service:
+  port: 5000
